@@ -1,7 +1,10 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using TransaccionesService.Configuration;
+using TransaccionesService.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddScoped<ITransaccionesRepository, TransaccionesRepository>();
+
 builder.Services.AddControllers();
 
 // Add services to the container.

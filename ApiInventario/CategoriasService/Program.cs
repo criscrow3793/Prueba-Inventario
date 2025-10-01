@@ -1,7 +1,9 @@
 using CategoriasService.Configuration;
+using CategoriasService.Repository;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddScoped<ICategoriasRepository, CategoriasRepository>();
 
 // Add services to the container.
 builder.Services.AddCors(options =>

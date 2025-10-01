@@ -1,7 +1,9 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using ProductosService.Configuration;
+using ProductosService.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddScoped<IProductosRepository, ProductosRepository>();
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
