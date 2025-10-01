@@ -3,24 +3,84 @@
   "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\transaccionesservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\transaccionesservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\repository\\transaccionesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\repository\\transaccionesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\repository\\itransaccionesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\repository\\itransaccionesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\controllers\\transaccionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\repository\\categoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\repository\\categoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\repositoty\\stockproductosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\repositoty\\stockproductosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\controllers\\stockproductoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\controllers\\stockproductoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\repository\\productosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\repository\\productosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\dto\\stockproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\dto\\stockproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\repository\\icategoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\repository\\icategoriasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\repository\\iproductosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\repository\\iproductosrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\productosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\productosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\categoriasservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
@@ -39,18 +99,6 @@
       "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\stockproductosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
       "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\stockproductosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
@@ -61,10 +109,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -79,10 +123,6 @@
       "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\dto\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\dto\\stockproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\dto\\stockproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\stockproductosservice\\dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A20AFC1-4BEC-4FC8-8525-7E0A59A9D4B9}|StockProductosService\\StockProductosService.csproj|solutionrelative:stockproductosservice\\dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -93,10 +133,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\categoriasservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{57324BEA-883A-465C-8313-D850E0289FE9}|CategoriasService\\CategoriasService.csproj|solutionrelative:categoriasservice\\dto\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\dto\\stockproductodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -123,10 +159,6 @@
       "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\configuration\\dbcontexttransacciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\productosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\productosservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\productosservice\\configuration\\dbcontextproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E394D28-8971-42C9-848F-076CF5278D38}|ProductosService\\ProductosService.csproj|solutionrelative:productosservice\\configuration\\dbcontextproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -144,10 +176,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|c:\\users\\admin\\source\\repos\\apiinventario\\transaccionesservice\\transaccionesservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{F62BA5EC-45C9-4BB3-B4BC-4CAFFD79E3B7}|TransaccionesService\\TransaccionesService.csproj|solutionrelative:transaccionesservice\\transaccionesservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     }
   ],
   "DocumentGroupContainers": [
@@ -157,19 +185,136 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITransaccionesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Repository\\ITransaccionesRepository.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Repository\\ITransaccionesRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Repository\\ITransaccionesRepository.cs",
+              "RelativeToolTip": "TransaccionesService\\Repository\\ITransaccionesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:54:30.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransaccionesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Repository\\TransaccionesRepository.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Repository\\TransaccionesRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Repository\\TransaccionesRepository.cs",
+              "RelativeToolTip": "TransaccionesService\\Repository\\TransaccionesRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwEgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:53:40.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Program.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Program.cs",
+              "RelativeToolTip": "TransaccionesService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:57:01.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Program.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Program.cs",
+              "RelativeToolTip": "ProductosService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:31:44.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransaccionesService.http",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.http",
+              "RelativeDocumentMoniker": "TransaccionesService\\TransaccionesService.http",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.http",
+              "RelativeToolTip": "TransaccionesService\\TransaccionesService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-29T23:45:29.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransaccionesController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Controllers\\TransaccionesController.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Controllers\\TransaccionesController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Controllers\\TransaccionesController.cs",
+              "RelativeToolTip": "TransaccionesService\\Controllers\\TransaccionesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T23:51:49.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "TransaccionesService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "TransaccionesService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T05:05:50.266Z",
+              "Title": "CategoriasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Repository\\CategoriasRepository.cs",
+              "RelativeDocumentMoniker": "CategoriasService\\Repository\\CategoriasRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Repository\\CategoriasRepository.cs",
+              "RelativeToolTip": "CategoriasService\\Repository\\CategoriasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:56:47.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockProductosRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Repositoty\\StockProductosRepository.cs",
+              "RelativeDocumentMoniker": "StockProductosService\\Repositoty\\StockProductosRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Repositoty\\StockProductosRepository.cs",
+              "RelativeToolTip": "StockProductosService\\Repositoty\\StockProductosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:33:46.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Program.cs",
+              "RelativeDocumentMoniker": "StockProductosService\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Program.cs",
+              "RelativeToolTip": "StockProductosService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:48:16.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICategoriasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Repository\\ICategoriasRepository.cs",
+              "RelativeDocumentMoniker": "CategoriasService\\Repository\\ICategoriasRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Repository\\ICategoriasRepository.cs",
+              "RelativeToolTip": "CategoriasService\\Repository\\ICategoriasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:54:20.261Z",
               "EditorCaption": ""
             },
             {
@@ -180,274 +325,27 @@
               "RelativeDocumentMoniker": "CategoriasService\\Program.cs",
               "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Program.cs",
               "RelativeToolTip": "CategoriasService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T03:20:37.536Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Program.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Program.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Program.cs",
-              "RelativeToolTip": "TransaccionesService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "ProductosRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Repository\\ProductosRepository.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Repository\\ProductosRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Repository\\ProductosRepository.cs",
+              "RelativeToolTip": "ProductosService\\Repository\\ProductosRepository.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswEYAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:57:01.318Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "ProductosService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "ProductosService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T03:03:20.038Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductosController.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Controllers\\ProductosController.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Controllers\\ProductosController.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Controllers\\ProductosController.cs",
-              "RelativeToolTip": "ProductosService\\Controllers\\ProductosController.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAowFUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T23:49:09.515Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TransaccionesController.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Controllers\\TransaccionesController.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Controllers\\TransaccionesController.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Controllers\\TransaccionesController.cs",
-              "RelativeToolTip": "TransaccionesService\\Controllers\\TransaccionesController.cs",
-              "ViewState": "AgIAAHQAAAAAAAAAAAAgwHUAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T23:51:49.263Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "StockProductosController.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Controllers\\StockProductosController.cs",
-              "RelativeDocumentMoniker": "StockProductosService\\Controllers\\StockProductosController.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Controllers\\StockProductosController.cs",
-              "RelativeToolTip": "StockProductosService\\Controllers\\StockProductosController.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-29T23:50:40.097Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CategoriasService.http",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\CategoriasService.http",
-              "RelativeDocumentMoniker": "CategoriasService\\CategoriasService.http",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\CategoriasService.http",
-              "RelativeToolTip": "CategoriasService\\CategoriasService.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-09-30T04:14:34.937Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CategoriasController.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Controllers\\CategoriasController.cs",
-              "RelativeDocumentMoniker": "CategoriasService\\Controllers\\CategoriasController.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Controllers\\CategoriasController.cs",
-              "RelativeToolTip": "CategoriasService\\Controllers\\CategoriasController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:15:02.647Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\appsettings.json",
-              "RelativeDocumentMoniker": "ProductosService\\appsettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\appsettings.json",
-              "RelativeToolTip": "ProductosService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T04:18:14.365Z",
+              "WhenOpened": "2025-10-01T05:05:18.373Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "StockProductosService.http",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.http",
-              "RelativeDocumentMoniker": "StockProductosService\\StockProductosService.http",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.http",
-              "RelativeToolTip": "StockProductosService\\StockProductosService.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-09-29T23:45:40.389Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Program.cs",
-              "RelativeDocumentMoniker": "StockProductosService\\Program.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Program.cs",
-              "RelativeToolTip": "StockProductosService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T02:48:16.187Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Program.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Program.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Program.cs",
-              "RelativeToolTip": "ProductosService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T03:31:44.994Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "StockProductoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\StockProductoDto.cs",
-              "RelativeDocumentMoniker": "StockProductosService\\Dto\\StockProductoDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\StockProductoDto.cs",
-              "RelativeToolTip": "StockProductosService\\Dto\\StockProductoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T02:44:01.2Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ProductoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\ProductoDto.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Dto\\ProductoDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\ProductoDto.cs",
-              "RelativeToolTip": "ProductosService\\Dto\\ProductoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:38:40.151Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "CategoriaDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Dto\\CategoriaDto.cs",
-              "RelativeDocumentMoniker": "CategoriasService\\Dto\\CategoriaDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Dto\\CategoriaDto.cs",
-              "RelativeToolTip": "CategoriasService\\Dto\\CategoriaDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:19:42.354Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Producto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\Producto.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Dto\\Producto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\Producto.cs",
-              "RelativeToolTip": "ProductosService\\Dto\\Producto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:24:01.424Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\appsettings.json",
-              "RelativeDocumentMoniker": "CategoriasService\\appsettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\appsettings.json",
-              "RelativeToolTip": "CategoriasService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T04:14:31.469Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "StockProductosService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Properties\\launchSettings.json",
-              "RelativeToolTip": "StockProductosService\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T03:03:34.436Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "CategoriaDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\CategoriaDto.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Dto\\CategoriaDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\CategoriaDto.cs",
-              "RelativeToolTip": "ProductosService\\Dto\\CategoriaDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:19:32.799Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "TransaccionDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\TransaccionDto.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\TransaccionDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\TransaccionDto.cs",
-              "RelativeToolTip": "TransaccionesService\\Dto\\TransaccionDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T16:43:14.683Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Transaccion.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\Transaccion.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\Transaccion.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\Transaccion.cs",
-              "RelativeToolTip": "TransaccionesService\\Dto\\Transaccion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:46:30.295Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
               "Title": "StockProducto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\StockProducto.cs",
               "RelativeDocumentMoniker": "StockProductosService\\Dto\\StockProducto.cs",
@@ -460,111 +358,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ProductoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\ProductoDto.cs",
-              "RelativeDocumentMoniker": "StockProductosService\\Dto\\ProductoDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\ProductoDto.cs",
-              "RelativeToolTip": "StockProductosService\\Dto\\ProductoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "StockProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Controllers\\StockProductosController.cs",
+              "RelativeDocumentMoniker": "StockProductosService\\Controllers\\StockProductosController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Controllers\\StockProductosController.cs",
+              "RelativeToolTip": "StockProductosService\\Controllers\\StockProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T05:24:42.511Z",
+              "WhenOpened": "2025-09-29T23:50:40.097Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "ProductoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\ProductoDto.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\ProductoDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\ProductoDto.cs",
-              "RelativeToolTip": "TransaccionesService\\Dto\\ProductoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "CategoriasService\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "CategoriasService\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T05:24:56.259Z",
+              "WhenOpened": "2025-09-30T04:15:02.647Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "StockProductoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\StockProductoDto.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\StockProductoDto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\StockProductoDto.cs",
-              "RelativeToolTip": "TransaccionesService\\Dto\\StockProductoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "ProductosService\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T05:46:51.696Z",
+              "WhenOpened": "2025-09-29T23:49:09.515Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "TransaccionesService",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.csproj",
-              "RelativeDocumentMoniker": "TransaccionesService\\TransaccionesService.csproj",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.csproj",
-              "RelativeToolTip": "TransaccionesService\\TransaccionesService.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-30T05:34:34.067Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "DbContextTransacciones.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Configuration\\DbContextTransacciones.cs",
-              "RelativeDocumentMoniker": "TransaccionesService\\Configuration\\DbContextTransacciones.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Configuration\\DbContextTransacciones.cs",
-              "RelativeToolTip": "TransaccionesService\\Configuration\\DbContextTransacciones.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "IProductosRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Repository\\IProductosRepository.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Repository\\IProductosRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Repository\\IProductosRepository.cs",
+              "RelativeToolTip": "ProductosService\\Repository\\IProductosRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:53:09.072Z",
+              "WhenOpened": "2025-10-01T05:04:56.712Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\appsettings.json",
-              "RelativeDocumentMoniker": "StockProductosService\\appsettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\appsettings.json",
-              "RelativeToolTip": "StockProductosService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T04:58:44.284Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\appsettings.json",
-              "RelativeDocumentMoniker": "TransaccionesService\\appsettings.json",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\appsettings.json",
-              "RelativeToolTip": "TransaccionesService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-30T04:59:51.378Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "DbContextProducto.cs",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Configuration\\DbContextProducto.cs",
-              "RelativeDocumentMoniker": "ProductosService\\Configuration\\DbContextProducto.cs",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Configuration\\DbContextProducto.cs",
-              "RelativeToolTip": "ProductosService\\Configuration\\DbContextProducto.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T01:45:56.194Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 17,
               "Title": "ProductosService.http",
               "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\ProductosService.http",
               "RelativeDocumentMoniker": "ProductosService\\ProductosService.http",
@@ -577,7 +423,273 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoriaDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Dto\\CategoriaDto.cs",
+              "RelativeDocumentMoniker": "CategoriasService\\Dto\\CategoriaDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Dto\\CategoriaDto.cs",
+              "RelativeToolTip": "CategoriasService\\Dto\\CategoriaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:19:42.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProductosService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProductosService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T03:03:20.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\appsettings.json",
+              "RelativeDocumentMoniker": "CategoriasService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\appsettings.json",
+              "RelativeToolTip": "CategoriasService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T04:14:31.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TransaccionesService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TransaccionesService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T05:05:50.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoriasService.http",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\CategoriasService.http",
+              "RelativeDocumentMoniker": "CategoriasService\\CategoriasService.http",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\CategoriasService.http",
+              "RelativeToolTip": "CategoriasService\\CategoriasService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-30T04:14:34.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductosService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\appsettings.json",
+              "RelativeToolTip": "ProductosService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T04:18:14.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StockProductosService.http",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.http",
+              "RelativeDocumentMoniker": "StockProductosService\\StockProductosService.http",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.http",
+              "RelativeToolTip": "StockProductosService\\StockProductosService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-29T23:45:40.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StockProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\StockProductoDto.cs",
+              "RelativeDocumentMoniker": "StockProductosService\\Dto\\StockProductoDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\StockProductoDto.cs",
+              "RelativeToolTip": "StockProductosService\\Dto\\StockProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:44:01.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Dto\\ProductoDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\ProductoDto.cs",
+              "RelativeToolTip": "ProductosService\\Dto\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:38:40.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\Producto.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Dto\\Producto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\Producto.cs",
+              "RelativeToolTip": "ProductosService\\Dto\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:24:01.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StockProductosService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StockProductosService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T03:03:34.436Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 32,
+              "Title": "CategoriaDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\CategoriaDto.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Dto\\CategoriaDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Dto\\CategoriaDto.cs",
+              "RelativeToolTip": "ProductosService\\Dto\\CategoriaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:19:32.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TransaccionDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\TransaccionDto.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\TransaccionDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\TransaccionDto.cs",
+              "RelativeToolTip": "TransaccionesService\\Dto\\TransaccionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:43:14.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\Transaccion.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\Transaccion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\Transaccion.cs",
+              "RelativeToolTip": "TransaccionesService\\Dto\\Transaccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:46:30.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "StockProductosService\\Dto\\ProductoDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Dto\\ProductoDto.cs",
+              "RelativeToolTip": "StockProductosService\\Dto\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:24:42.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\ProductoDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\ProductoDto.cs",
+              "RelativeToolTip": "TransaccionesService\\Dto\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:24:56.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "StockProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\StockProductoDto.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Dto\\StockProductoDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Dto\\StockProductoDto.cs",
+              "RelativeToolTip": "TransaccionesService\\Dto\\StockProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T05:46:51.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TransaccionesService.csproj",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.csproj",
+              "RelativeDocumentMoniker": "TransaccionesService\\TransaccionesService.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.csproj",
+              "RelativeToolTip": "TransaccionesService\\TransaccionesService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T05:34:34.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DbContextTransacciones.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Configuration\\DbContextTransacciones.cs",
+              "RelativeDocumentMoniker": "TransaccionesService\\Configuration\\DbContextTransacciones.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\Configuration\\DbContextTransacciones.cs",
+              "RelativeToolTip": "TransaccionesService\\Configuration\\DbContextTransacciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T04:53:09.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\appsettings.json",
+              "RelativeDocumentMoniker": "StockProductosService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\appsettings.json",
+              "RelativeToolTip": "StockProductosService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T04:58:44.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\appsettings.json",
+              "RelativeDocumentMoniker": "TransaccionesService\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\appsettings.json",
+              "RelativeToolTip": "TransaccionesService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T04:59:51.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DbContextProducto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Configuration\\DbContextProducto.cs",
+              "RelativeDocumentMoniker": "ProductosService\\Configuration\\DbContextProducto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\ProductosService\\Configuration\\DbContextProducto.cs",
+              "RelativeToolTip": "ProductosService\\Configuration\\DbContextProducto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T01:45:56.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
               "Title": "DbContextCategorias.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\CategoriasService\\Configuration\\DbContextCategorias.cs",
               "RelativeDocumentMoniker": "CategoriasService\\Configuration\\DbContextCategorias.cs",
@@ -585,12 +697,11 @@
               "RelativeToolTip": "CategoriasService\\Configuration\\DbContextCategorias.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:11:22.48Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-30T04:11:22.48Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 41,
               "Title": "DbContextStockProducto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\Configuration\\DbContextStockProducto.cs",
               "RelativeDocumentMoniker": "StockProductosService\\Configuration\\DbContextStockProducto.cs",
@@ -598,25 +709,23 @@
               "RelativeToolTip": "StockProductosService\\Configuration\\DbContextStockProducto.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T02:22:33.512Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-30T02:22:33.512Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "StockProductosService",
+              "DocumentIndex": 42,
+              "Title": "StockProductosService.csproj",
               "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.csproj",
               "RelativeDocumentMoniker": "StockProductosService\\StockProductosService.csproj",
               "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\StockProductosService\\StockProductosService.csproj",
               "RelativeToolTip": "StockProductosService\\StockProductosService.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-30T02:20:41.498Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-30T02:20:41.498Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 43,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -624,21 +733,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "ViewState": "AgIAAAAVAAAAAAAAAAAiwBEVAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-09-30T00:18:18.045Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "TransaccionesService.http",
-              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.http",
-              "RelativeDocumentMoniker": "TransaccionesService\\TransaccionesService.http",
-              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ApiInventario\\TransaccionesService\\TransaccionesService.http",
-              "RelativeToolTip": "TransaccionesService\\TransaccionesService.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-09-29T23:45:29.966Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-30T00:18:18.045Z"
             }
           ]
         }

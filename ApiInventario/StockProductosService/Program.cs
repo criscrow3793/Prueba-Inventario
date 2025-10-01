@@ -1,7 +1,9 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using StockProductosService.Configuration;
+using StockProductosService.Repositoty;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddScoped<IStockProductosRepository,StockProductosRepository>();
 
 
 builder.Services.AddControllers();
