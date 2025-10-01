@@ -1,0 +1,225 @@
+<p-toast></p-toast>
+
+<div class="card">
+    <p-fieldset legend="Registro de transacción" [toggleable]="true">
+        <div class="grid p-fluid mt-3">
+
+            <!-- Columna izquierda con inputs -->
+            <div class="col-7">
+
+                <p-listbox [options]="productosLst" optionLabel="nombreProducto" [(ngModel)]="selectedProducto"
+                    [style]="{'max-height':'30rem', 'width':'100%'}" [filter]="true"
+                    filterPlaceholder="Filtrar por nombre" (ngModelChange)="onProductoSeleccionado($event)">
+
+                    <ng-template let-product pTemplate="item">
+                        <div class="flex flex-wrap p-2 align-items-center gap-3">
+                            <img [src]="'assets/layout/images/imagenesproductos/' + product.imagenProducto"
+                                [alt]="product.nombreProducto" class="w-4rem shadow-2 flex-shrink-0 border-round" />
+
+                            <div class="flex-1 flex flex-column gap-2">
+                                <span class="font-bold">{{ product.nombreProducto }}</span>
+                                <div class="flex align-items-center gap-2">
+                                    <i class="pi pi-tag text-sm"></i>
+                                    <span>{{ product.descripcionCategoria }}</span>
+
+                                </div>
+                                <div class="flex align-items-center gap-2">
+                                    <span
+                                        style="background-color: rgb(8, 217, 8);color: white;border-radius: 5px;padding: 2px;">Stock:
+                                        {{ product.cantidadActual }}</span>
+
+                                </div>
+                            </div>
+
+                            <span class="font-bold text-900">
+                                {{ product.precioUnitarioProducto | currency:'USD' }}
+                            </span>
+                        </div>
+                    </ng-template>
+                </p-listbox>
+
+
+
+            </div>
+
+            <div class="col-5">
+                <div class="field">
+                    <span class="p-float-label">
+                        <p-dropdown optionLabel="descripcion" [options]="tipoTransaccionLst"
+                            [(ngModel)]="selectedTipoTransaccion" placeholder="Seleccione tipo de transacción"
+                            [showClear]="true"></p-dropdown>
+                        <label for="inputtext">Seleccione tipo de transacción</label>
+                    </span>
+                </div>
+                <br>
+                <div class="field mt-3">
+                    <span class="p-float-label">
+                        <input type="text" id="inputtext" pInputText [(ngModel)]="cliente">
+                        <label for="inputtext">Ingrese un cliente</label>
+                    </span>
+                </div>
+                <br>
+                <div class="field mt-3">
+                    <span class="p-float-label">
+                        <input type="text" id="inputtext" pInputText [(ngModel)]="preciounitario" readonly>
+                        <label for="inputtext">Precio Unitario</label>
+                    </span>
+                </div>
+                <div class="field mt-3">
+                    <label for="inputtext">Cantidad</label>
+
+                    <p-inputNumber [(ngModel)]="cantidad" (ngModelChange)="calcularTotal()" [showButtons]="true"
+                        buttonLayout="horizontal" spinnerMode="horizontal" inputId="horizontal"
+                        decrementButtonClass="p-button-secondary" incrementButtonClass="p-button-secondary"
+                        incrementButtonIcon="pi pi-plus" decrementButtonIcon="pi pi-minus" />
+                </div>
+                <br>
+
+                <div class="field mt-3">
+                    <span class="p-float-label">
+                        <input type="text" id="inputtext" pInputText [(ngModel)]="total" readonly>
+                        <label for="inputtext">Total</label>
+                    </span>
+                </div>
+
+            </div>
+            <div class="field col-2 md:col-2">
+                <button pButton pRipple type="button" label="Guardar" (click)="guardar()"
+                    class="p-button-outlined p-button-success"></button>
+            </div>
+            <div class="field col-2 md:col-2">
+                <button pButton pRipple type="button" label="Cancelar" (click)="cancel()"
+                    class="p-button-outlined p-button-danger"></button>
+            </div>
+        </div>
+
+    </p-fieldset>
+    <br>
+    <p-fieldset legend="Listado de Transacciones" [toggleable]="true">
+        <div class="grid">
+            <div class="col-12">
+                <p-table #dt1 [(selection)]="selectedTransaccion" selectionMode="single" [value]="transaccionesLst"
+                    dataKey="idTransaccion" [rows]="10"  [rowHover]="true" styleClass="p-datatable-gridlines"
+                    [paginator]="true" 
+                    [globalFilterFields]="['clienteId','tipoTransaccion','precioTotal','codigoProducto','nombreProducto','precioUnitarioProducto','descripcionCategoria']"
+                    responsiveLayout="scroll">
+                    <ng-template pTemplate="caption">
+                        <div class="flex justify-content-between flex-column sm:flex-row">
+                            <button pButton label="Limpiar" class=" p-button-outlined mb-2" icon="pi pi-filter-slash"
+                                (click)="clear(dt1)"></button>
+                            <span class="p-input-icon-left mb-2">
+                                <i class="pi pi-search"></i>
+                                <input pInputText type="text" #filter (input)="onGlobalFilter(dt1, $event)"
+                                    placeholder="buscar" class="w-full" />
+                            </span>
+                        </div>
+                    </ng-template>
+                    <ng-template pTemplate="header">
+                        <tr>
+
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Cliente
+                                    <p-columnFilter type="text" field="clienteId" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Tipo transacción
+                                    <p-columnFilter type="text" field="tipoTransaccion" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+
+
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Cod Producto
+                                    <p-columnFilter type="text" field="codigoProducto" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Producto
+                                    <p-columnFilter type="text" field="nombreProducto" display="menu"
+                                       ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Categoría
+                                    <p-columnFilter type="text" field="descripcionCategoria" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Cantidad
+
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Precio Unitario
+
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Precio Total
+
+                                </div>
+                            </th>
+
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="body" let-transaccion>
+                        <tr [pSelectableRow]="transaccion">
+                            <td>
+                                {{transaccion.clienteId}}
+                            </td>
+                            <td>
+                                {{transaccion.tipoTransaccion}}
+                            </td>
+
+                            <td>
+                                {{transaccion.codigoProducto}}
+                            </td>
+                            <td>
+                                {{transaccion.nombreProducto}}
+                            </td>
+                            <td>
+                                {{transaccion.descripcionCategoria}}
+                            </td>
+                            <td>
+                                {{transaccion.cantidad}}
+                            </td>
+                            <td>
+                                {{transaccion.precioUnitarioProducto}}
+                            </td>
+                            <td>
+                                {{transaccion.precioTotal}}
+                            </td>
+
+
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="emptymessage">
+                        <tr>
+                            <td colspan="8">No items found.</td>
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="loadingbody">
+                        <tr>
+                            <td colspan="8">Loading items data. Please wait.</td>
+                        </tr>
+                    </ng-template>
+                </p-table>
+            </div>
+        </div>
+
+        <!--fin table-->
+    </p-fieldset>
+</div>

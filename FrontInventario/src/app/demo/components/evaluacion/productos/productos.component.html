@@ -1,0 +1,177 @@
+<p-toast></p-toast>
+
+
+<div class="card">
+    <p-fieldset legend="Ingreso de productos" [toggleable]="true">
+        <div class="grid p-fluid mt-3 ">
+            <div class="field col-12 md:col-12">
+                <span class="p-float-label">
+                    <p-dropdown optionLabel="descripcionCategoria" [options]="categoriasLst"
+                        [(ngModel)]="selectedCategoria" placeholder="Seleccione una categoría"
+                        [showClear]="true"
+                        ></p-dropdown>
+                    <label for="inputtext">Seleccione una categoría</label>
+                </span>
+
+            </div>
+            <div class="field col-6 md:col-6">
+
+                <span class="p-float-label">
+                    <input type="text" id="inputtext" pInputText [(ngModel)]="codigoProducto">
+                    <label for="inputtext">Ingrese un código</label>
+                </span>
+            </div>
+            <div class="field col-6 md:col-6">
+
+                <span class="p-float-label">
+                    <input type="text" id="inputtext" pInputText [(ngModel)]="nombreProducto">
+                    <label for="inputtext">Ingrese un nombre</label>
+                </span>
+            </div>
+            <div class="field col-6 md:col-6">
+
+                <span class="p-float-label">
+                    <input type="text" id="inputtext" pInputText [(ngModel)]="descripcionProducto">
+                    <label for="inputtext">Ingrese una descripción</label>
+                </span>
+            </div>
+            <div class="field col-3 md:col-3">
+
+                <span class="p-float-label">
+                    <input type="number" id="inputtext" pInputText [(ngModel)]="precioUnitarioProducto">
+                    <label for="inputtext">Precio unitario</label>
+                </span>
+            </div>
+            <div class="field col-3 md:col-3">
+                <p-fileUpload mode="basic" chooseLabel="Subir Imagen" chooseIcon="pi pi-upload" name="demo[]"
+                    url="https://www.primefaces.org/cdn/api/upload.php" accept="image/*" maxFileSize="1000000" />
+            </div>
+            <div class="field col-12 md:col-2" >
+                <button pButton pRipple type="button" label="Guardar" (click)="guardarProducto()"
+                    class="p-button-outlined p-button-success"></button>
+            </div>
+            <div class="field col-12 md:col-2" >
+                <button pButton pRipple type="button" label="Cancelar" (click)="cancelarProducto()"
+             class="p-button-outlined p-button-danger"></button>
+            </div>
+        </div>
+
+
+
+    </p-fieldset>
+    <br>
+
+    <p-fieldset legend="Listado de productos" [toggleable]="true">
+
+        <!--table-->
+        <div class="grid">
+            <div class="col-12 md:col-12">
+                <p-table #dt1 [(selection)]="selectedProducto"  [value]="productosLst"
+                    dataKey="idProducto" [rows]="10"  [rowHover]="true"
+                    styleClass="p-datatable-gridlines table-auto" [paginator]="true"
+                    
+                    [globalFilterFields]="['codigoProducto','nombreProducto','descripcionProducto','descripcionCategoria']"
+                    responsiveLayout="scroll">
+                    <ng-template pTemplate="caption">
+                        <div class="flex justify-content-between flex-column sm:flex-row">
+                            <button pButton label="Limpiar" class=" p-button-outlined mb-2" icon="pi pi-filter-slash"
+                                (click)="clear(dt1)"></button>
+                            <span class="p-input-icon-left mb-2">
+                                <i class="pi pi-search"></i>
+                                <input pInputText type="text" #filter (input)="onGlobalFilter(dt1, $event)"
+                                    placeholder="buscar" class="w-full" />
+                            </span>
+                        </div>
+                    </ng-template>
+                    <ng-template pTemplate="header">
+                        <tr>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Código
+                                    <p-columnFilter type="text" field="codigoProducto" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    nombre
+                                    <p-columnFilter type="text" field="nombreProducto" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Descripción
+                                    <p-columnFilter type="text" field="descripcionProducto" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Precio Unitario
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Imagen Producto
+                                </div>
+                            </th>
+                            <th>
+                                <div class="flex justify-content-between align-items-center">
+                                    Categoria
+                                    <p-columnFilter type="text" field="descripcionCategoria" display="menu"
+                                        ></p-columnFilter>
+                                </div>
+                            </th>
+                            <th>
+
+                            </th>
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="body" let-prod>
+                        <tr [pSelectableRow]="prod">
+                            <td>
+                                {{prod.codigoProducto}}
+                            </td>
+                            <td>
+                                {{prod.nombreProducto}}
+                            </td>
+                            <td>
+                                {{prod.descripcionProducto}}
+                            </td>
+                            <td>
+                                {{prod.precioUnitarioProducto}}
+
+                            </td>
+                            <td>
+<img [src]="'assets/layout/images/imagenesproductos/' + prod.imagenProducto" alt="imagen producto" width="50" height="50"
+    style="object-fit: cover; border-radius: 4px;" />
+                            </td>
+                            <td>
+                                {{prod.descripcionCategoria}}
+                            </td>
+                            <td>
+                                <button pButton class="p-button-outlined p-button-primary" type="button"
+                                    icon="pi pi-pencil" (click)="seleccionarProducto(prod)"></button>
+                                <button pButton class="p-button-outlined p-button-danger" type="button"
+                                    icon="pi pi-trash" (click)="elimnarProducto(prod)"></button>
+                            </td>
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="emptymessage">
+                        <tr>
+                            <td colspan="8">No items found.</td>
+                        </tr>
+                    </ng-template>
+                    <ng-template pTemplate="loadingbody">
+                        <tr>
+                            <td colspan="8">Loading items data. Please wait.</td>
+                        </tr>
+                    </ng-template>
+                </p-table>
+            </div>
+        </div>
+
+        <!--fin table-->
+    </p-fieldset>
+</div>

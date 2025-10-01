@@ -1,0 +1,117 @@
+  
+  a {
+    color: #2f2f2f;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url("/./assets/layout/images/Universidad_Internacional_SEK_Ecuador.jpg");
+    z-index: 10;
+  }
+  
+  .modal {
+    width: 700px;
+    margin-left: -350px;
+    background-color: rgba(8, 83, 148, .8);
+    border-radius: 5px;
+    z-index: 11;
+  }
+  
+  .close {
+    font-size: 16px;
+    font-weight: 100;
+    color: #D3D3D3;
+    float: right;
+    border: none;
+    margin-right: 5px;
+    background-color: #fff;
+    outline: none;
+  }
+  
+  
+  /* Left side content */
+  
+  .logo {
+    width: 230px;
+    margin-top: 105px;
+    margin-left: 25px;
+
+  }
+  
+  .login-text {
+    width: 250px;
+    margin-top: 50px;
+  }
+  
+   
+  .brand {
+    margin-left: 25px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+  }
+  
+  
+  /* Right-side */
+  
+  .form {
+    width: 400px;
+    background-color: #fff;
+    margin-left: -50px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    z-indez: 12;
+  }
+  
+  .form-inner {
+    padding: 30px;
+  }
+  
+  
+  /* Tabs */
+  
+  .form-content {
+    display: none;
+  }
+  
+  .form-content.current {
+    display: inherit;
+  }
+  
+  .position {
+    height: 480px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    margin-top: -240px;
+  }
+  
+  .clear {
+    height: 15px;
+  }
+  
+  input:first-of-type {
+    margin-top: 40px;
+  }
+  
+  .signin {
+    background-color: rgba(8, 83, 148, .8);
+    padding: 15px;
+    width: 100%;
+    color: #fff;
+    margin-top: 30px;
+  }
+  
+  .hijo {
+    /* centrar vertical y horizontalmente */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -25px 0 0 -100px; /* aplicar a top y al margen izquierdo un valor negativo para completar el centrado del elemento hijo */
+  }

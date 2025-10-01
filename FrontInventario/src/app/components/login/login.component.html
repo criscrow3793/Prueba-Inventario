@@ -1,0 +1,39 @@
+<body>
+    <div class="overlay"></div>
+    <div class="modal position">
+        <img src="assets/layout/images/logo-white.png" class="logo">
+        <!-- <img src="assets/layout/images/logo-dark.png" class="logo"> -->
+        <div class="brand login-text">
+            <p>
+                Bienvenidos a la Universidad Internacional SEK.
+            </p>
+            <p>
+                El mejor lugar para el mejor momento de tu vida.
+            </p>
+        </div>
+        <div class="form position">
+            <div class="form-inner">
+                <!-- Tabs-->
+                <div style="margin-top: 50px;text-align: center;font-weight: bold;font-size: 18px;">
+                    <span>EVALUACIÓN INTEGRAL DOCENTE</span>
+                </div>
+                <div class="hijo">
+                    <p-button label="Acceder con Gmail" styleClass="p-button-raised p-button-text"
+                        icon="pi pi-google"></p-button>
+                    <p-button (click)="op.toggle($event)" icon="pi pi-info-circle"
+                        styleClass="p-button-rounded  p-button-text"></p-button>
+                    <p-overlayPanel #op>
+                        <ng-template pTemplate="content">
+                            <p class="font-bold">
+                                Para acceder al sistema, asegurese de ingresar con una cuenta educativa "UISEK"
+                            </p>
+                            <p class="font-bold">
+                                Ejemplo:example@uisek.edu.ec
+                            </p>
+                        </ng-template>
+                    </p-overlayPanel>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>

@@ -1,0 +1,6 @@
+@StockProductosService_HostAddress = http://localhost:5027
+
+GET {{StockProductosService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

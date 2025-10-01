@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ProductosService\\ProductosService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "StockProductosService\\StockProductosService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CategoriasService\\CategoriasService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TransaccionesService\\TransaccionesService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
